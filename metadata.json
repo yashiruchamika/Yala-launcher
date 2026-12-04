@@ -1,0 +1,6 @@
+{
+  "name": "Yala",
+  "description": "Customizable search-first home screen launcher with flexible app sorting, modular widgets, and live layout theming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

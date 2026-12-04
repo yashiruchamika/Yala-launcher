@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Yala</string>
+    <string name="search_hint_default">Search apps, math, conversions…</string>
+    <string name="customize_home">Customize Home</string>
+    <string name="all_apps">All Apps</string>
+    <string name="favorites_title">Pinned</string>
+    <string name="most_used_title">Most Frequent</string>
+    <string name="device_pulse_title">Device Pulse</string>
+    <string name="quick_notes_title">Focus Scratchpad</string>
+    <string name="add_note_hint">Jot down a quick reminder or task…</string>
+    <string name="no_apps_found">No matching apps found</string>
+    <string name="hidden_apps_label">Hidden Apps</string>
+</resources>
